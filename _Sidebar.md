@@ -6,3 +6,5 @@
 * Quality New Model Reporting
 * SDC Intellect Data
 ### [BI Documentation](https://github.com/jdinampo/test/wiki/Documentation)
+* Ninja Helpdesk Dashboard Reporting Solutions
+* DE + NCC Jira Tickets
