@@ -1,4 +1,4 @@
-## BI WIKI
+## WIKI SUMMARY
 
 - [Home Page](https://github.com/jdinampo/test/wiki)
   - BI Org Chart
